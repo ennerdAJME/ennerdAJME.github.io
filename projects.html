@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arish Jan Portfolio</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+  
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home"> <img src="/assets/Your_paragraph_text-removebg-preview.png" alt=""> </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#about">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="projects.html">Projects</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#contact">Contact Info</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#Web_Dev">Academics</a>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+<section id="projects">
+    <div class="container">
+
+        <h2 class="fw-bold mb-5">My Projects</h2>
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-6 text-center mb-4">
+                <div class="project-card">
+
+                    <h1 class="fw-bold">Alien Invasion</h1>
+
+                   <p>
+                    <a href="https://www.python.org/" target="_blank">
+                    <img src="/assets//images-removebg-preview (2).png"
+                    width="40"
+                    height="40"
+                    class="me-2">
+                    </a>
+                  
+                  <h5>Python</h5>
+                  </p>
+
+                    <p>An arcade style clone of Space Invaders.</p>
+
+                    <img src="/assets/Screenshot 2026-06-05 150812.png"
+                         alt="Alien Invasion"
+                         class="img-fluid project-img">
+                </div>
+            </div>
+
+            <div class="col-md-6 text-center mb-4">
+                <div class="project-card">
+
+                    <h1 class="fw-bold">Goblin Runner</h1>
+
+                   <p>
+                    <a href="https://www.python.org/" target="_blank">
+                    <img src="/assets//images-removebg-preview (2).png"
+                    width="40"
+                    height="40"
+                    class="me-2">
+                   </a>
+                  <h5>Python</h5>
+                  </p>
+
+                    <p>First demo game me and my classmates made.</p>
+
+                    <img src="/assets/Goblin runner level 2.png"
+                         alt="Goblin Runner"
+                         class="img-fluid project-img">
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section>
+      <div class="container">
+        <div class="row">
+          <div class="col-sm p-5">
+            <div class="card rounded-5 shadow p-5 text-center">
+              <div class="h1">Academic Related</div>
+            </div>
+          </div>
+        </div>
+        <div class="row" id="Web_Dev"></div>
+      </div>
+    </section>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <script>
+      var activities = [
+        {
+          id: 1,
+          title: "Bento Layout",
+          directory: "https://ennerdajme.github.io/academic/A1_Bento_layout/",
+        },
+        {
+          id: 2,
+          title: "JSON",
+          directory: "https://ennerdajme.github.io/academic/A2_json/",
+        },
+        {
+          id: 3,
+          title: "Midterms",
+          directory: "https://ennerdajme.github.io/academic/Midterms/",
+        },
+      ];
+
+      var elDev = document.getElementById("Web_Dev");
+      for (let i = 0; i < activities.length; i++) {
+        elDev.innerHTML += `
+    <div class="col-md-6 col-lg-4">
+      <a href="${activities[i].directory}"
+         class="text-decoration-none text-reset">
+        <div class="card p-3 my-3 shadow text-center">
+          <div class="h3">${activities[i].title}</div>
+        </div>
+      </a>
+    </div>
+  `;
+      }
+    </script>
+  </body>
+</html>
+
+ </body>
+</html>
