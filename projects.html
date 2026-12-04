@@ -153,20 +153,34 @@
 
       var elDev = document.getElementById("Web_Dev");
       for (let i = 0; i < activities.length; i++) {
-        elDev.innerHTML += `
-    <div class="col-md-6 col-lg-4">
-      <a href="${activities[i].directory}"
-         class="text-decoration-none text-reset">
-        <div class="card p-3 my-3 shadow text-center">
-          <div class="h3">${activities[i].title}</div>
+
+  var qrCode = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(activities[i].directory)}`;
+
+  elDev.innerHTML += `
+    <div class="col-md-6 col-lg-4 mb-4">
+      <div class="card p-4 my-3 shadow text-center rounded-4">
+        <a href="${activities[i].directory}"
+           target="_blank"
+           class="text-decoration-none text-dark">
+          <div class="h3 fw-bold">
+            ${activities[i].title}
+          </div>
+        </a>
+        <div class="mb-3">
+          <img 
+            src="${qrCode}"
+            alt="QR Code for ${activities[i].title}"
+            class="img-fluid"
+            width="200"
+            height="200"
+          >
         </div>
-      </a>
+
+      </div>
     </div>
   `;
-      }
+}
+
     </script>
   </body>
-</html>
-
- </body>
 </html>
